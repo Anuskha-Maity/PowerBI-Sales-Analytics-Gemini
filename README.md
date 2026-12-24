@@ -4,7 +4,7 @@
 
 Which region sold the most, and which earned the most profit? Across 6,000 simulated Indian retail orders, the West led sales while the South led gross profit. This four-page Power BI report explores that gap, examines discounts and customer demand, and projects sales for the next three months. An optional Gemini assistant explains results for the current selection.
 
-[Power BI report](report/Sales_Performance_Dashboard_Anuskha_Maity.pbix) · [Excel workbook](data/Sales_Performance.xlsx) · [CSV files](data/csv) · [DAX measures](docs/dax.md) · [Assistant setup](assistant/README.md)
+
 
 ![Overview of monthly sales, sales by category, regional margins and five headline KPIs](screenshots/01-overview.png)
 
