@@ -54,7 +54,7 @@ West sold **₹207,972.55 more** than South, yet South earned **₹152,308.45 mo
 <img width="1366" height="728" alt="Sales_Performance_Dashboard_Overview" src="https://github.com/user-attachments/assets/b9c4cad1-09a5-4071-b2bb-017a4a9630e4" />
 
 
-### 2. Customers and products
+### 2. Customers and Products
 
 **Who places larger orders, and where do sales turn into losses?**
 
@@ -89,7 +89,7 @@ A practical next step is to test a minimum margin for table promotions and track
 
 
 
-### 3. Sales forecast
+### 3. Sales Forecast
 
 **How much did sales grow over comparable months, and what do the next three months look like?**
 
@@ -217,7 +217,7 @@ DIVIDE(
 
 ### Refresh from the Excel workbook
 
-The PBIX retains the original computer’s Excel file path. To refresh on another computer, open **Home → Transform data**. In Power Query Editor, select **Home → Data source settings**, choose the workbook and click **Change Source**. Browse to [data/Sales_Performance.xlsx](Sales_Performance.xlsx), confirm the selection, then choose **Close & Apply** and refresh.
+The PBIX retains the original computer’s Excel file path. To refresh on another computer, open **Home → Transform data**. In Power Query Editor, select **Home → Data source settings**, choose the workbook and click **Change Source**. Browse to [Sales_Performance.xlsx](Sales_Performance.xlsx), confirm the selection, then choose **Close & Apply** and refresh.
 
 ### Connect Gemini if desired
 
